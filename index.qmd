@@ -12,4 +12,6 @@ For a more extensive list of consequences of the $abc$ conjecture, see this exce
 
 {{< include _catalog.qmd >}}
 
+* * *
+
 Amos Turchet created this page with AI assistance.
