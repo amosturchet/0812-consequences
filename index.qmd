@@ -2,7 +2,7 @@
 title: "Consequences of the December 2026 announcement"
 ---
 
-What would follow from the $abc$ and Vojta inequalities in the joint announcement posted on 8 December 2026 in Rome (7 December UTC)? The accompanying archive contains Lean statements with proof placeholders.
+This catalogue traces consequences of results announced by mathematician Levent Alpöge on 8 December 2026 (Rome time, 7 December UTC) and obtained jointly with a collaborator. It covers $abc$, effective Roth and Mordell, Vojta, and Bombieri–Lang. The accompanying archive contains Lean statements with proof placeholders.
 
 [Announcement](https://x.com/__alpoge__/status/2130080183470411888) · [Lean statements](https://alpo.ge/statements_only.tar.gz)
 
