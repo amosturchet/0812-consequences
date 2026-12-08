@@ -11,3 +11,5 @@ If you want to contribute to the list, follow the [contribution instructions on 
 For a more extensive list of consequences of the $abc$ conjecture, see this excellent [compilation by Abderrahmane Nitaj](https://nitaj.users.lmno.cnrs.fr/abc.html#Consequences).
 
 {{< include _catalog.qmd >}}
+
+Amos Turchet created this page with AI assistance.
