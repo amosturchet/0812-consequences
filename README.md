@@ -27,9 +27,10 @@ rendered HTML. Mathematical review happens in the pull request.
 ## Preview locally
 
 Install Python 3.11 or later and Quarto (the workflow uses Quarto 1.10.18).
-Run `quarto render` and open `_site/index.html`. Run `quarto preview` to serve the
-page locally. After editing a file in `results/`, rerun the render if preview
-does not rebuild automatically.
+Run `python3 scripts/catalog.py` followed by `quarto render` and open
+`_site/index.html`. Run `quarto preview` to serve the page locally. After
+editing a file in `results/`, rerun `python3 scripts/catalog.py` to regenerate
+the catalogue.
 
 ## Publishing
 
