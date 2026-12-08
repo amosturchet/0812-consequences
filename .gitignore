@@ -1,0 +1,7 @@
+/.quarto/
+/_catalog.qmd
+/_site/
+__pycache__/
+.DS_Store
+
+**/*.quarto_ipynb

@@ -1,0 +1,72 @@
+/*-- scss:defaults --*/
+$primary: #8a3b3b;
+$body-bg: #fbfaf8;
+$body-color: #2f3337;
+$headings-color: #202428;
+$link-color: #8a3b3b;
+$link-hover-color: #682c2c;
+$font-family-sans-serif: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+$headings-font-family: ui-serif, Georgia, Cambria, "Times New Roman", serif;
+$navbar-bg: #263238;
+$navbar-fg: #f7f7f5;
+
+/*-- scss:rules --*/
+body {
+  line-height: 1.65;
+}
+
+.navbar-brand {
+  font-family: $headings-font-family;
+  font-weight: 700;
+}
+
+#title-block-header {
+  margin-bottom: 1rem;
+}
+
+h2 {
+  margin-top: 2rem;
+  color: $primary;
+}
+
+h3 {
+  margin-top: 1.5rem;
+}
+
+.dependency-graph {
+  overflow-x: auto;
+  background: #fff;
+  border: 1px solid #e4e0dc;
+  border-radius: .3rem;
+  padding: .65rem;
+}
+
+.dependency-graph .cell-output-display {
+  overflow: visible;
+}
+
+.dependency-graph .figure {
+  display: block;
+  min-width: 35rem;
+  margin: 0;
+}
+
+.dependency-graph svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dependency-graph a:hover text,
+.dependency-graph a:focus text {
+  text-decoration: underline;
+}
+
+.result-meta {
+  color: #5f6a70;
+  font-size: .92rem;
+}
+
+main.content mjx-container[display="true"] {
+  overflow: auto hidden;
+}

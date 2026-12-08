@@ -1,0 +1,28 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+  pre-render: scripts/catalog.py
+
+website:
+  title: "Conditional results"
+  site-url: https://amosturchet.github.io/0812-consequences/
+  site-path: /0812-consequences/
+  search: false
+  navbar:
+    right:
+      - text: "Homepage"
+        href: https://amosturchet.github.io/
+      - text: "Contribute on GitHub"
+        href: https://github.com/amosturchet/0812-consequences#contributing
+
+format:
+  html:
+    theme: [cosmo, styles.scss]
+    html-math-method: mathjax
+    toc: false
+    fig-responsive: true
+    highlight-style: none
+
+lang: en
