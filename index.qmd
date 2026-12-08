@@ -6,6 +6,8 @@ This catalogue traces consequences of results announced by mathematician Levent 
 
 [Announcement](https://x.com/__alpoge__/status/2130080183470411888) · [Lean statements](https://alpo.ge/statements_only.tar.gz)
 
-[Consequences of the $abc$ conjecture compiled by Abderrahmane Nitaj](https://nitaj.users.lmno.cnrs.fr/abc.html#Consequences)
+If you want to contribute to the list, follow the [contribution instructions on GitHub](https://github.com/amosturchet/0812-consequences#contributing).
+
+For a more extensive list of consequences of the $abc$ conjecture, see this excellent [compilation by Abderrahmane Nitaj](https://nitaj.users.lmno.cnrs.fr/abc.html#Consequences).
 
 {{< include _catalog.qmd >}}
