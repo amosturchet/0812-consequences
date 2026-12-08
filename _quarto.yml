@@ -3,7 +3,6 @@ project:
   output-dir: _site
   render:
     - index.qmd
-  pre-render: scripts/catalog.py
 
 website:
   title: "Conditional results"

@@ -28,7 +28,10 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
         with:
           version: "1.10.18"
-      - run: quarto render
+      - name: Generate the catalogue and render the site
+        run: |
+          python3 scripts/catalog.py
+          quarto render
       - name: Save review preview
         if: github.event_name == 'pull_request'
         uses: actions/upload-artifact@v7
